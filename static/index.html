@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BLOCKOUT 스튜디오</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ffb218'/%3E%3Cpath d='M9 9h8a4 4 0 0 1 1 8 4 4 0 0 1-1 8H9z' fill='%2314161a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<header id="top">
+  <button class="brand" data-act="home" title="작품 목록"><i></i><b>BLOCKOUT</b><span>스튜디오</span></button>
+  <input id="title" aria-label="작품 이름" spellcheck="false">
+  <nav id="steps" aria-label="작업 순서"></nav>
+  <div class="side">
+    <div class="seg small" id="engine" title="새로 만드는 실사의 기본 엔진"></div>
+    <button id="server" class="chip" data-act="server" title="ComfyUI"></button>
+    <button id="share" class="chip off" data-act="share" title="다른 작업자와 함께 쓰기"></button>
+    <button class="ghost" data-act="history">기록</button>
+    <button class="ghost" id="folder" data-act="folder" title="작품 폴더 열기">폴더</button>
+  </div>
+</header>
+<main id="board">
+  <div id="space" tabindex="0" aria-label="노드 작업판"><svg id="wires"></svg><div id="world"></div><div id="lasso"></div></div>
+  <aside id="rail" aria-label="노드 더하기"></aside>
+  <section id="now" aria-live="polite"></section>
+  <div id="zoom"><button data-act="fit" title="모두 보기 (F)">모두 보기</button><button data-act="tidy" title="줄 맞추기 (L)">정리</button><button data-act="undo" title="되돌리기 (Ctrl+Z)">되돌리기</button><span id="scale">100%</span></div>
+</main>
+<aside id="panel" aria-label="고른 노드"></aside>
+<section id="home" hidden></section>
+<div id="modal" hidden></div>
+<div id="toasts" aria-live="assertive"></div>
+<script src="/app.js"></script>
+</body>
+</html>
